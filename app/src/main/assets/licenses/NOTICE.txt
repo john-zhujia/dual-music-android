@@ -1,0 +1,18 @@
+Dual Music Android
+
+This product includes protocol work adapted from NeteaseCloudMusicApi
+Copyright (c) 2013-2022 Binaryify, under the MIT License.
+
+This product includes protocol work adapted from KuGouMusicApi
+Copyright (c) 2023 MakcRe, under the MIT License.
+
+This product includes ZXing Core 3.5.3.
+Copyright (C) 2010 ZXing authors.
+Licensed under the Apache License, Version 2.0.
+http://www.apache.org/licenses/LICENSE-2.0
+
+The accompanying license texts preserve their applicable terms.
+
+Version 0.4.0 adapts UI layout hierarchy and dimensions from PonyMusic.
+Copyright 2024 wangchenyan, Apache License 2.0.
+See PonyMusic-NOTICE.txt for the revision, adaptation scope and modifications.

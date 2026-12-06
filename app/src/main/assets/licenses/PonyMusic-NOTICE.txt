@@ -1,0 +1,18 @@
+PonyMusic / 波尼音乐
+Copyright 2024 wangchenyan
+Apache License, Version 2.0
+
+Upstream: https://github.com/wangchenyan/ponymusic
+Reference revision: f3c502c9e9d448174c644d77dc0492c7b59d555b
+License declaration: upstream README.md, License section.
+Full Apache License included alongside this file in Apache-2.0.txt.
+
+John's Music Harbor 0.4.0 adapts the layout hierarchy and dimensions from
+activity_main.xml, layout_play_bar.xml, activity_playing.xml,
+activity_playing_control.xml, fragment_current_playlist.xml and
+item_current_playlist.xml for its original native Java UI.
+
+Modifications: dual-provider library/search navigation, custom drawn icons,
+original record and album background rendering, quality/source information,
+independent lyrics, and authoritative editable playback queue. The upstream
+application, third-party frameworks, artwork and icons are not included.

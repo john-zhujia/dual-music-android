@@ -1,0 +1,25 @@
+# Build outputs and local signing keys
+.local-build/
+build/
+dist/
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.class
+
+# Local device instrumentation and internal dev logs
+device-tests/
+docs/*
+!docs/screenshots/
+docs/screenshots/*
+!docs/screenshots/home.png
+!docs/screenshots/player.png
+!docs/screenshots/queue.png
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
