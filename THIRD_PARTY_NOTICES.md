@@ -1,6 +1,6 @@
 # Third-party notices
 
-The original application code is MIT licensed. The following projects informed or are included in this distribution; their own terms remain applicable.
+The original application code is licensed under MIT + NO CLAUDE License (MITNC-1.0, SPDX: LicenseRef-MITNC-1.0; see LICENSE). The following projects informed or are included in this distribution; their own terms remain applicable.
 
 - **NeteaseCloudMusicApi 4.32.0**, Copyright (c) 2013–2022 Binaryify, MIT. Protocol reference: https://github.com/Binaryify/NeteaseCloudMusicApi . Full text: `app/src/main/assets/licenses/NeteaseCloudMusicApi-MIT.txt`.
 - **KuGouMusicApi 1.6.2 source snapshot**, Copyright (c) 2023 MakcRe, MIT. Protocol reference: https://github.com/MakcRe/KuGouMusicApi . Full text: `app/src/main/assets/licenses/KuGouMusicApi-MIT.txt`.
