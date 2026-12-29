@@ -1,5 +1,7 @@
 # John’s Music Harbor (`dual-music-android`) · Android v0.5.7
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 把**网易云音乐**与**酷狗音乐概念版**的喜欢歌曲、搜索与在线播放整合进同一个原生 Android 播放器（包名 `app.dualmusic`，支持 Android 8.0 及以上）。手机端直接连接两个官方平台，无需桌面中继或常驻电脑服务端。
 
 ## 界面预览
@@ -98,8 +100,8 @@ dual-music-android/
 └── package-source.ps1            # 源码归档脚本
 ```
 
-## 开源许可与免责声明
+## 许可协议与免责声明
 
-- 本项目原创代码采用 [MIT License](LICENSE) 开源。
+- 本项目原创代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX: `LicenseRef-MITNC-1.0`，源码可用协议）发布。
 - 第三方引用与协议参考详情见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 及 `app/src/main/assets/licenses/`。
 - **使用声明**：本软件仅作为个人跨平台音乐聚合播放工具，所有账号登录及音源请求均由用户通过自身合法账号向官方平台发起，严格遵循账号已有播放权限，不提供任何付费绕过、加密破解或版权音乐资源托管。
